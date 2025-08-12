@@ -1,0 +1,12 @@
+/* Add styles for tables, forms */
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+form { display: grid; gap: 10px; }
+input { padding: 5px; }
+
+/* ... (existing styles) */
+#querySection { margin-top: 20px; }
+#queryForm { display: grid; gap: 10px; margin-bottom: 20px; }
+#queryResults { width: 100%; border-collapse: collapse; }
+#queryResults th, #queryResults td { border: 1px solid #ddd; padding: 8px; }
+button:disabled { background: #cccccc; cursor: not-allowed; opacity: 0.6; }
